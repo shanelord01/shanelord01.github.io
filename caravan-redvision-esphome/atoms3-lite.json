@@ -1,0 +1,23 @@
+{
+  "name": "Openarc (AtomS3 Lite)",
+  "version": "1.05.10",
+  "home_assistant_domain": "esphome",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "https://shanelord01.github.io/caravan-openarc-esphome/caravan-atoms3-lite-1.05.10.factory.bin",
+          "offset": 0
+        }
+      ],
+      "ota": {
+        "path": "https://shanelord01.github.io/caravan-openarc-esphome/caravan-atoms3-lite-1.05.10.ota.bin",
+        "md5": "977f9eff8792c5cdc39971e26056c18d",
+        "release_url": "https://github.com/shanelord01/caravan-openarc-esphome/releases/tag/v1.05.10",
+        "summary": "Openarc 1.05.10"
+      }
+    }
+  ]
+}

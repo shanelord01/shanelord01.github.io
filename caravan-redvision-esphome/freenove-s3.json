@@ -1,0 +1,23 @@
+{
+  "name": "Openarc (Freenove ESP32-S3)",
+  "version": "1.05.10",
+  "home_assistant_domain": "esphome",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "https://shanelord01.github.io/caravan-openarc-esphome/caravan-freenove-s3-1.05.10.factory.bin",
+          "offset": 0
+        }
+      ],
+      "ota": {
+        "path": "https://shanelord01.github.io/caravan-openarc-esphome/caravan-freenove-s3-1.05.10.ota.bin",
+        "md5": "2c9b7e66bee2025115cd24f16b2695fb",
+        "release_url": "https://github.com/shanelord01/caravan-openarc-esphome/releases/tag/v1.05.10",
+        "summary": "Openarc 1.05.10"
+      }
+    }
+  ]
+}
